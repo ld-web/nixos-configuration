@@ -233,7 +233,7 @@
     kdePackages.kdenlive
     unstable.laravel
     libreoffice-fresh
-    unstable.liteparse # Parse PDF and Office files
+    #unstable.liteparse # Parse PDF and Office files
     lshw # Hardware information
     mailpit
     microsoft-edge
